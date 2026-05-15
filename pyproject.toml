@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name            = "naulix"
+version         = "0.1.0"
+description     = "Official Python SDK for the NAULIX API — XRPL-native staged-escrow trade settlement."
+readme          = "README.md"
+requires-python = ">=3.10"
+license         = { text = "Apache-2.0" }
+authors         = [{ name = "NAULIX" }]
+keywords        = ["naulix", "xrpl", "trade-finance", "escrow", "ripple"]
+classifiers     = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "httpx>=0.25,<1.0",
+]
+
+[project.urls]
+Homepage      = "https://naulix.io"
+Documentation = "https://docs.naulix.io"
+Repository    = "https://github.com/DSR-WET/naulix"
+Issues        = "https://github.com/DSR-WET/naulix/issues"
+
+[tool.setuptools.packages.find]
+include = ["naulix*"]
